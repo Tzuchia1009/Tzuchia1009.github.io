@@ -71,3 +71,30 @@ body{font-size:17px;line-height:1.85}h1,h2,h3,h4{font-weight:600;letter-spacing:
 .empty{padding:34px 0}
 .empty button{margin-top:12px;border:1px solid var(--line);background:#fff;color:var(--blue);padding:8px 14px;min-height:44px}
 @media(max-width:760px){.talk-archive{padding-top:42px}.talk-archive .section-top,.recognition .section-top{align-items:start}.talk-archive .section-top>p,.recognition .section-top>p{text-align:left}.filters{gap:7px}.paper{grid-template-columns:minmax(0,1fr) 46px}.paper-year{grid-column:1/-1;display:flex;gap:9px;align-items:baseline}.paper>div:nth-child(2){grid-column:1}.paper .paper-link{grid-column:1}.paper .cite{grid-column:2;grid-row:2/5;align-self:start}.talk{grid-template-columns:minmax(0,1fr) 70px}.talk-dates{grid-column:1/-1;flex-direction:row;align-items:baseline;gap:10px}.talk>div:nth-child(2){grid-column:1}.talk-category{grid-column:2;grid-row:2}.archive-search{margin-bottom:17px}}
+
+#highlights .expertise-grid article{display:flex;flex-direction:column;align-items:flex-start}
+#highlights .expertise-grid p{flex:1}
+#perception .chapter-copy p:not(.question)+p{margin-top:12px}
+#frontfish .division{display:block;font-size:17px;color:var(--muted);margin-top:2px}
+html[lang=en] .identity>span>span{text-wrap:balance}
+@media(max-width:760px) {
+  html[lang=zh-Hant] .hero-intro br{display:block}
+  .paper{grid-template-columns:minmax(0,1fr) auto}
+  .paper>div:nth-child(2){grid-column:1/-1}
+  .paper .cite{grid-row:3;grid-column:2;justify-self:end;white-space:nowrap;color:var(--blue)}
+  .paper .paper-link{grid-row:3;display:inline-flex;gap:6px;align-items:center;justify-self:start;padding:0}
+  .paper .record-role{color:var(--muted)}
+}
+
+/* Publication summary and the award ceremony photograph. */
+.paper-summary{margin-top:12px;font-size:15px;line-height:1.75;color:var(--ink)}
+#frontfish{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:clamp(24px,4vw,56px)}
+.award-role{display:block;color:var(--blue);margin:14px 0 6px;font-size:15px}
+.award-photo img{height:auto;aspect-ratio:3/2}
+.award-photo>span{bottom:12px;right:12px}
+@media(max-width:760px){
+  #frontfish{grid-template-columns:minmax(0,1fr);gap:16px}
+  .paper-summary{font-size:14px}
+  .paper-year>span br{display:none}
+  .paper-year time{margin-left:8px}
+}
