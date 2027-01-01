@@ -261,3 +261,27 @@ if (reader) {
   document.addEventListener('focusin',e=>{ if(!reader.contains(e.target)) openMenu(false); });
   reader.addEventListener('keydown',e=>{ if(e.key==='Escape'){ openMenu(false);toggle.focus(); } });
 }
+
+// The published deadline includes the entire final minute in Taiwan.
+const listing = document.querySelector('[data-registration]');
+if (listing) {
+  const closes = Date.parse(listing.querySelector('time[datetime]').dateTime) + 60000;
+  let expiry;
+  function checkDeadline() {
+    clearTimeout(expiry);
+    const remaining = closes - Date.now();
+    const closed = remaining <= 0;
+    if (listing.dataset.registration === 'news') {
+      listing.hidden = closed;
+    } else {
+      listing.querySelector('[data-status]').textContent = closed
+        ? tr('報名已截止', 'Registration closed') : tr('報名截止', 'Registration deadline');
+      listing.querySelector('[data-label]').textContent = closed
+        ? tr('官方課程資訊', 'Course details') : tr('官方課程與報名資訊', 'Course and registration details');
+    }
+    if (remaining > 0) expiry = setTimeout(checkDeadline, Math.min(remaining, 2147483647));
+  }
+  checkDeadline();
+  addEventListener('pageshow', checkDeadline);
+  document.addEventListener('visibilitychange', checkDeadline);
+}

@@ -627,3 +627,63 @@ figcaption{color:var(--muted);font-size:var(--minor);line-height:1.58;margin-top
 }
 .flip button:focus-visible,.reader button:focus-visible{outline-offset:2px}
 @media(max-height:510px){.site-header{position:relative}:root{scroll-padding-top:12px}}
+
+/* Teaching schedule and professional course */
+.entries .batch{white-space:nowrap;font-size:var(--minor);font-weight:550;color:var(--blue)}
+.entries [data-registration] > span{flex-wrap:wrap;row-gap:3px}
+.entries [data-registration][hidden]+a{border-top:0;padding-top:0}
+.timetable{padding:8px 0 30px}
+.term-heading{display:flex;justify-content:space-between;align-items:baseline;gap:5px 26px;flex-wrap:wrap;margin-bottom:16px}
+.term-heading h3{font-size:1.16rem;letter-spacing:.01em}
+.term-heading>span,.timetable table{font-size:var(--minor)}
+.term-heading>span,.slot span+span,.timetable td:last-child,.mobile-group{color:var(--muted)}
+.timetable table{border-collapse:collapse;text-align:left;width:100%;line-height:1.5;border-bottom:1px solid var(--ink)}
+.timetable :is(td,th){padding:13px 16px;vertical-align:baseline}
+.timetable thead{background:var(--sea);color:white}
+.timetable th{font-weight:600}
+.timetable tbody th{color:var(--blue);width:10%;background:var(--wash);vertical-align:top}
+.timetable abbr{text-decoration:none}
+.timetable tbody+tbody{border-top:1px solid #96abbc}
+.timetable tr+tr{border-top:1px solid #dce4eb}
+.timetable td strong{font-size:1.05em;font-weight:590}
+.timetable td:last-child{width:24%}
+.timetable .slot{font-variant-numeric:tabular-nums}
+.slot span{display:inline-block;white-space:nowrap}
+.slot span+span{margin-left:12px}
+.mobile-group{display:none}
+.timetable+.practice-note{border-top:1px solid var(--rule)}
+.cohort[data-registration]{grid-column:1/-1;display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:18px 5%;border-top:3px solid var(--blue);background:white;padding:clamp(18px,2.4vw,36px);margin-bottom:14px}
+.cohort-bottom{display:flex;gap:8px 20px;flex-wrap:wrap}
+.course-facts,.apply strong{color:var(--blue);font-weight:620}
+.cohort[data-registration] h3{font-size:1.26rem}
+.course-period{font-weight:560;margin-bottom:8px}
+.instructor{margin-top:10px;color:var(--muted)}
+.apply{border-left:1px solid var(--rule);padding-left:9%;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.apply time{font-size:1.02rem;font-weight:550;line-height:1.55;font-variant-numeric:tabular-nums}
+.apply time span{white-space:nowrap;display:block}
+.apply a{display:inline-flex;align-items:center;justify-content:center;gap:.55em;background:var(--sea);padding:10px 16px;min-height:48px;color:white;margin-top:9px;font-weight:570;line-height:1.4;border-radius:4px}
+.apply a:hover,.apply a:focus-visible{background:var(--blue)}
+@media(min-width:761px) and (max-width:1030px){
+ .cohort[data-registration]{grid-template-columns:1.2fr 1fr;gap:4%}
+ .apply{padding-left:6%}
+}
+@media(max-width:1030px){
+ .timetable .slot span{display:block;margin:0}
+ .timetable :is(td,th){padding:12px}
+ .timetable td:last-child{width:22%}
+}
+@media(max-width:760px){
+ .timetable :is(td,th){padding:12px 8px;vertical-align:top}
+ .timetable th:first-child{width:auto;white-space:nowrap}
+ .timetable .slot{width:1%;white-space:nowrap}
+ .timetable :is(td,th):last-child{display:none}
+ .mobile-group{display:block}
+ .cohort[data-registration]{grid-template-columns:minmax(0,1fr);margin-bottom:24px}
+ .apply{border:0;border-top:1px solid var(--rule);padding:14px 0 0}
+ .apply a{width:100%;text-align:center}
+ .apply time span{display:inline-block}
+ .term-heading h3,.cohort[data-registration] h3{font-size:1.12rem}
+}
+@media(max-width:389px){
+ .timetable :is(td,th){padding:11px 5px;font-size:16px}
+}
