@@ -192,6 +192,8 @@ h3{font-size:1.12rem;font-weight:600}
 .bio aside>h2{margin:19px 0 5px;font-size:1.4rem}
 .bio aside>p{font-family:var(--display);font-size:1.13rem}
 .bio .about-links{border-top:1px solid var(--rule);padding-top:14px}
+.paper .paper-evidence{display:block;max-width:758px;margin:20px auto 0}
+#agents .chapter-copy p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .publication-archive{margin-top:35px}
 
 /* Research sections and published figures */
