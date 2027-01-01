@@ -4,13 +4,15 @@
 
 ## 結構與維護
 
-兩種語言各五頁：index.html、research.html、publications.html、engagement.html、about.html。語言切換保留目前頁面、章節與篩選參數。現用樣式及程式為 assets/v6/site.css、assets/v6/site.js。舊資產目錄保留以維持相容。
+兩種語言各五頁：index.html、research.html、publications.html、engagement.html、about.html。語言切換保留目前頁面、章節與篩選參數。現用樣式及程式為 assets/v7/site.css、assets/v7/site.js。舊資產目錄保留以維持相容。
 
 靜態 HTML，不需建置或安裝套件。僅更新儲存庫 academic/ 目錄。部署由 GitHub Pages 的 main 分支根目錄提供。
 
 文案採中立語氣，黃子嘉為淡江大學人工智慧學系助理教授、資訊工程博士；專長涵蓋人工智慧研究、人才培育、專案管理與業界實務。研究依相關著作整理為可信任 AI 與智慧代理治理、多模態學習與視覺語言理解、時空表徵學習與需求預測，提供技術關鍵字及相關論文連結。正式文獻題名與演講主辦單位依來源保留。
 
-首頁以京都 IEEE ICASI 發表實拍介紹研究者。標題用思源宋體繁中與 Source Serif 4，正文採系統無襯線字，桌機 18px、手機 17px。中英文字型子集隨頁面提供，授權見 assets/v6/scholar-OFL.txt 及 serif-OFL.txt，未收錄字元使用系統字型。新增頁面標題時檢查缺字與替代字型。
+首頁使用京都 IEEE ICASI 會議、AI 工作坊與 FrontFish 頒獎的實拍照片，提供手動切換與原圖檢視。三個研究入口分別連至會議、影片、捷運案例。頁首使用個人英文縮寫 TH，與學校、學會標誌無關。
+
+繁中標題使用思源宋體，英文字體為 Newsreader 與 Inter。授權見 assets/v6/scholar-OFL.txt、assets/v7/news-OFL.txt 和 assets/v7/inter-OFL.txt。標題子集未收錄的字元及中文內文由系統字體顯示。內文預設桌機 22px、手機 20px。頁首 AA 提供三段字級，以瀏覽器本機儲存沿用選擇。
 
 圖片支援放大、原尺寸查看、鍵盤關閉與焦點復原。學術著作和演講提供搜尋、類別、年份、重設與分頁，每頁 10 筆。網址保留 q、category、year 與 page 參數。複製引用會複製書目純文字與已知的 DOI 網址。新增論文時同步兩種語言的書目與首頁精選、著作分類總數，保留已公開的 id 以維持舊連結。
 
