@@ -24,7 +24,7 @@ Email：tchuang1009@gmail.com。ORCID：https://orcid.org/0009-0001-7370-0046。
 
 內容依提供的研究論文、簡報與演講紀錄整理，更新至 2027-01-01。完整成果檔案收錄14篇期刊文章、22篇會議論文、1件申請中專利及2篇專業文章；交流頁以77筆主題紀錄呈現87場已完成演講與工作坊，相同主題及主辦單位合併日期，另列10筆競賽紀錄及3筆論文獎項／入選。另列4個國立陽明交通大學雷射系統研究中心遠距專班。尚在規劃、資料有誤、指定刪除及中國大陸授課合作活動不公開。各項紀錄標示第一作者、共同作者、參賽者或指導老師等角色；英文題名為網站編譯，正式書目與中文原始紀錄仍以來源文件為準。
 
-- assets/v6/icasi.webp 是 2026 年京都 IEEE ICASI 的會議發表紀錄，faculty.webp 來自本人形象照，imp.webp 是 IMP 2025 頒獎合照。
+- 首頁、放大檢視與相關頁面的分享預覽使用 assets/v7/icasi-kyoto.jpg，為 2026 年京都 IEEE ICASI 的會議發表實拍原照（1477 × 1108）。舊照 assets/v6/icasi.webp 保留供既有連結存取。faculty.webp 來自本人形象照，imp.webp 是 IMP 2025 頒獎合照。
 - assets/v6/dhrf.png 取自 DHRF 會議稿圖 2，旁附表格逐一列出圖中的 F1 分數。assets/v6/drift.png 取自 DRIFT 期刊稿圖 3，說明 2023 年 12 月 31 日臺北捷運的旅運量。兩張圖沿用原稿配色與標註。
 - assets/v6/workshop.webp、medical.webp、mentoring.webp 是下列原始活動照片的網頁版，點圖可查看原始尺寸。
 - assets/v4/frontfish-2026.webp：2026 年 11 月 26 日第四屆諾大師海洋大數據競賽頒獎合照（FrontFish，大專組佳作），1800 × 1200。
