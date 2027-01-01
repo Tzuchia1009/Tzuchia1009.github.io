@@ -73,7 +73,11 @@ h3{font-size:1.12rem;font-weight:600}
 .cover :focus-visible{outline-color:var(--gold)}
 .album{position:absolute;inset:0 0 0 auto;width:min(72%,1170px);z-index:-1}
 .album .scene{height:100%;width:100%;position:absolute;inset:0}
-.scene img{height:100%;object-fit:cover;object-position:60% 62%}
+.scene img{height:100%;object-fit:cover;object-position:53% 49%}
+/* Render the backlit conference shot with legible shadows while retaining the original JPEG. */
+.scene:first-child{overflow:hidden}
+.scene:first-child img,.image-scroll img[src$="icasi-talk.jpg"]{filter:url(#projector-light) saturate(.9)}
+.scene:first-child img{transform:scale(1.08);transform-origin:14% 50%}
 .scene::after{position:absolute;inset:0;content:"";background:linear-gradient(90deg,var(--sea) 0%,rgba(10,35,59,.94) 9%,rgba(10,35,59,.73) 24%,rgba(10,35,59,.3) 44%,rgba(10,35,59,.04) 67%,transparent 84%),linear-gradient(0deg,rgba(3,18,33,.9),rgba(5,21,36,.33) 13%,transparent 37%)}
 .scene:focus-visible{outline-offset:-5px}
 .scene:focus-visible::after{box-shadow:inset 0 0 0 4px var(--gold)}
@@ -390,7 +394,7 @@ figcaption{color:var(--muted);font-size:var(--minor);line-height:1.58;margin-top
  .role:lang(en){font-size:20px}
  .role:lang(en) span{font-size:17px}
  .album{width:70%}
- .scene img{object-position:60% 55%}
+ .scene img{object-position:49% 51%}
  .scene::after{background:linear-gradient(90deg,var(--sea),rgba(10,35,59,.84) 25%,rgba(10,35,59,.63) 41%,transparent 71%),linear-gradient(0deg,rgba(3,18,33,.96),rgba(3,18,33,.55) 18%,transparent 36%)}
  .identity,.identity:lang(en){width:57%}
  .paths a{font-size:18px;padding:8px 19px;min-height:49px}
@@ -423,8 +427,7 @@ figcaption{color:var(--muted);font-size:var(--minor);line-height:1.58;margin-top
  .cover-inner{padding:calc(var(--pic) - 110px) 0 53px}
  .album{width:100%;height:var(--pic)}
  .scene img{object-position:55% 54%}
- .scene:first-child{overflow:hidden}
- .scene:first-child img{transform:scale(1.15);transform-origin:43% 90%}
+ .scene:first-child img{transform:scale(1.18);transform-origin:18% 62%}
  .scene::after{background:linear-gradient(to top,var(--sea),rgba(10,35,59,.87) 14%,rgba(10,35,59,.38) 37%,rgba(10,35,59,.04) 54%,rgba(10,35,59,.12) 72%,rgba(5,21,37,.78)),linear-gradient(53deg,rgba(10,35,59,.9),transparent 60%)}
  .controls-photo{inset:8px 0 auto;justify-content:space-between;gap:6px}
  .credit{font-size:15px;line-height:1.32;max-width:66%}
